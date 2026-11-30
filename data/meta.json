@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:57:17.699Z",
+  "updatedAt": "2026-11-30T20:36:53.667Z",
   "epoch": null,
   "lstCount": 76,
   "status": "ok",
@@ -38,7 +38,7 @@
     },
     "inflation": {
       "ok": true,
-      "note": "822 validators, gross 2.14% from 350 gauges, epoch 1099"
+      "note": "623 validators, gross 2.14% from 291 gauges, epoch 1099"
     },
     "jupiterMeta": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "jupiter": {
       "ok": true,
-      "note": "70/76 exit quotes"
+      "note": "74/76 exit quotes"
     }
   }
 }
