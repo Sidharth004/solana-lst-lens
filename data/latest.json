@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:41:40.921Z",
+  "updatedAt": "2026-12-14T05:58:43.271Z",
   "epoch": null,
   "lsts": [
     {
@@ -28,7 +28,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 215,
+        "avgValidatorRank": 367,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -37,7 +37,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.929,
+        "priceImpactPct": 0.066,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -70,7 +70,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 9,
+        "avgValidatorRank": 10,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -79,7 +79,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.877,
+        "priceImpactPct": 0.274,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -112,7 +112,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 215,
+        "avgValidatorRank": 367,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -121,7 +121,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.899,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -154,7 +154,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 71,
+        "avgValidatorRank": 49,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -163,7 +163,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.082,
+        "priceImpactPct": 0.044,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -196,7 +196,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 131,
+        "avgValidatorRank": 116,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -246,14 +246,14 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 50683.31
+          "Kamino": 51482.28
         },
-        "totalDeployed": 50683.31,
+        "totalDeployed": 51482.28,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.039,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -295,7 +295,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.373,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -328,7 +328,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 69,
+        "avgValidatorRank": 46,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -370,7 +370,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 215,
+        "avgValidatorRank": 367,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -379,7 +379,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 18.869,
+        "priceImpactPct": 18.378,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -412,7 +412,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 322,
+        "avgValidatorRank": 308,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -454,7 +454,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 369,
+        "avgValidatorRank": 365,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -463,7 +463,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.19,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -494,18 +494,18 @@
         "isEstimate": true
       },
       "decentralization": {
-        "validatorCount": 1,
-        "stakeConcentration": 1,
-        "avgValidatorRank": 601,
+        "validatorCount": 2,
+        "stakeConcentration": 0.5,
+        "avgValidatorRank": 484,
         "delinquentValidatorCount": 1,
-        "grade": "F",
+        "grade": "D",
         "isEstimate": true,
         "source": "rpc"
       },
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.269,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -547,7 +547,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.127,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -580,7 +580,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 466,
+        "avgValidatorRank": 474,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -589,7 +589,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 2.085,
+        "priceImpactPct": 1.491,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -622,7 +622,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 342,
+        "avgValidatorRank": 300,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -631,7 +631,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.158,
+        "priceImpactPct": 0.172,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -664,7 +664,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 215,
+        "avgValidatorRank": 367,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -673,7 +673,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.657,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -692,21 +692,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.076215,
       "advertisedApy": null,
-      "realizedApy": 5.007,
+      "realizedApy": 5.032,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.09,
+      "yieldTrend30d": 0.14,
       "yieldSplit": {
         "baseStakingApy": 4.5,
-        "mevApy": 0.011,
-        "otherApy": 0.496,
+        "mevApy": 0.015,
+        "otherApy": 0.517,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 474,
+        "avgValidatorRank": 479,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -721,8 +721,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.915,
-        "netApyAfterExit": 4.092
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.032
       },
       "auditCount": null,
       "launchDate": "2025-02-16",
@@ -740,21 +740,21 @@
       "feePct": 5,
       "exchangeRate": 1.183945,
       "advertisedApy": null,
-      "realizedApy": 5.316,
+      "realizedApy": 5.319,
       "realizedApyBasis": "recent",
       "apyGap": null,
       "yieldTrend30d": 0.29,
       "yieldSplit": {
-        "baseStakingApy": 2.067,
+        "baseStakingApy": 2.092,
         "mevApy": 0.012,
-        "otherApy": 3.237,
+        "otherApy": 3.215,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 8,
         "stakeConcentration": 0.711,
-        "avgValidatorRank": 441,
+        "avgValidatorRank": 442,
         "delinquentValidatorCount": 0,
         "grade": "D",
         "isEstimate": true,
@@ -762,16 +762,16 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 444553.27,
+          "Kamino": 444514.19,
           "Save": 15609.76
         },
-        "totalDeployed": 460163.03,
+        "totalDeployed": 460123.95,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.085,
-        "netApyAfterExit": 5.231
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.319
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -803,7 +803,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 59,
+        "avgValidatorRank": 53,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -812,7 +812,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0,
+        "priceImpactPct": 0.028,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -831,21 +831,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.104989,
       "advertisedApy": null,
-      "realizedApy": 3.862,
+      "realizedApy": 3.859,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.031,
-        "otherApy": 1.76,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.027,
+        "otherApy": 1.736,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 350,
+        "avgValidatorRank": 325,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -855,7 +855,7 @@
       "exitCost": {
         "sampleSizeSol": 1000,
         "priceImpactPct": 0,
-        "netApyAfterExit": 3.862
+        "netApyAfterExit": 3.859
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -887,7 +887,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 510,
+        "avgValidatorRank": 511,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -896,7 +896,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.565,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -929,7 +929,7 @@
       "decentralization": {
         "validatorCount": 39,
         "stakeConcentration": 0.082,
-        "avgValidatorRank": 254,
+        "avgValidatorRank": 253,
         "delinquentValidatorCount": 2,
         "grade": "B",
         "isEstimate": true,
@@ -938,7 +938,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.752,
+        "priceImpactPct": 0.152,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -957,12 +957,12 @@
       "feePct": 2.5,
       "exchangeRate": 1.013891,
       "advertisedApy": null,
-      "realizedApy": 0.519,
+      "realizedApy": 0.518,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 0.519,
+        "baseStakingApy": 0.518,
         "mevApy": 0,
         "otherApy": 0,
         "blockspaceApy": null,
@@ -971,7 +971,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 215,
+        "avgValidatorRank": 367,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -981,7 +981,7 @@
       "exitCost": {
         "sampleSizeSol": 1000,
         "priceImpactPct": 0,
-        "netApyAfterExit": 0.519
+        "netApyAfterExit": 0.518
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1055,7 +1055,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 35,
+        "avgValidatorRank": 60,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1086,18 +1086,18 @@
       "realizedApy": 5.827,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.34,
+      "yieldTrend30d": 0.53,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
-        "mevApy": 0.248,
-        "otherApy": 3.399,
+        "baseStakingApy": 2.206,
+        "mevApy": 0.062,
+        "otherApy": 3.559,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 35,
+        "avgValidatorRank": 60,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1125,21 +1125,21 @@
       "feePct": 5,
       "exchangeRate": 1.185469,
       "advertisedApy": null,
-      "realizedApy": 6.056,
+      "realizedApy": 6.051,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.011,
-        "otherApy": 3.974,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.012,
+        "otherApy": 3.943,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 282,
+        "avgValidatorRank": 218,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1149,7 +1149,7 @@
       "exitCost": {
         "sampleSizeSol": 1000,
         "priceImpactPct": 0,
-        "netApyAfterExit": 6.056
+        "netApyAfterExit": 6.051
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1167,14 +1167,14 @@
       "feePct": 5,
       "exchangeRate": 1.175801,
       "advertisedApy": null,
-      "realizedApy": 5.181,
+      "realizedApy": 4.853,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.17,
+      "yieldTrend30d": -0.03,
       "yieldSplit": {
-        "baseStakingApy": 4.5,
+        "baseStakingApy": 2.14,
         "mevApy": null,
-        "otherApy": 0.681,
+        "otherApy": 2.713,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -1190,8 +1190,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.797,
-        "netApyAfterExit": 4.384
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.853
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1209,21 +1209,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.189701,
       "advertisedApy": null,
-      "realizedApy": 5.218,
+      "realizedApy": 5.213,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.28,
+      "yieldTrend30d": 0.3,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": 0.012,
-        "otherApy": 0.706,
+        "otherApy": 0.701,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 360,
+        "avgValidatorRank": 375,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1231,15 +1231,15 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 1704816.69
+          "Kamino": 1465831.43
         },
-        "totalDeployed": 1704816.69,
+        "totalDeployed": 1465831.43,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.961,
-        "netApyAfterExit": 4.257
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.213
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1257,21 +1257,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.178746,
       "advertisedApy": null,
-      "realizedApy": 5.929,
+      "realizedApy": 5.924,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
-        "mevApy": 0.012,
-        "otherApy": 3.737,
+        "baseStakingApy": 2.206,
+        "mevApy": 0.011,
+        "otherApy": 3.707,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 294,
+        "avgValidatorRank": 270,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1280,8 +1280,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.385,
-        "netApyAfterExit": 5.544
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.924
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1299,21 +1299,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.19559,
       "advertisedApy": null,
-      "realizedApy": 5.428,
+      "realizedApy": 5.303,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.52,
+      "yieldTrend30d": 0.42,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.006,
-        "otherApy": 3.351,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.012,
+        "otherApy": 3.195,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 477,
+        "avgValidatorRank": 470,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1328,8 +1328,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.303,
-        "netApyAfterExit": 4.125
+        "priceImpactPct": 0.653,
+        "netApyAfterExit": 4.65
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1347,21 +1347,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.211477,
       "advertisedApy": null,
-      "realizedApy": 7.226,
+      "realizedApy": 7.22,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
+        "baseStakingApy": 2.206,
         "mevApy": 0.009,
-        "otherApy": 5.037,
+        "otherApy": 5.005,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 66,
+        "avgValidatorRank": 84,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1370,8 +1370,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 5.641,
-        "netApyAfterExit": 1.585
+        "priceImpactPct": 0.087,
+        "netApyAfterExit": 7.133
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1389,21 +1389,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.171934,
       "advertisedApy": null,
-      "realizedApy": 5.94,
+      "realizedApy": 5.935,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.13,
-        "otherApy": 3.739,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.133,
+        "otherApy": 3.706,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 145,
+        "avgValidatorRank": 197,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1412,8 +1412,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.088,
-        "netApyAfterExit": 4.852
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.935
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1431,21 +1431,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.177468,
       "advertisedApy": null,
-      "realizedApy": 5.017,
+      "realizedApy": 5.036,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.26,
+      "yieldTrend30d": 0.3,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.079,
-        "otherApy": 2.867,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.08,
+        "otherApy": 2.86,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 131,
+        "avgValidatorRank": 116,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1460,8 +1460,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.918,
-        "netApyAfterExit": 4.099
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.036
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1479,21 +1479,21 @@
       "feePct": 5,
       "exchangeRate": 1.21207,
       "advertisedApy": null,
-      "realizedApy": 5.758,
+      "realizedApy": 5.796,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.39,
+      "yieldTrend30d": 0.44,
       "yieldSplit": {
-        "baseStakingApy": 2.092,
-        "mevApy": 0.101,
-        "otherApy": 3.565,
+        "baseStakingApy": 2.118,
+        "mevApy": 0.112,
+        "otherApy": 3.566,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 116,
+        "avgValidatorRank": 168,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1502,8 +1502,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.276,
-        "netApyAfterExit": 4.482
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.796
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1521,21 +1521,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.180262,
       "advertisedApy": null,
-      "realizedApy": 6.415,
+      "realizedApy": 6.409,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
-        "mevApy": 0.088,
-        "otherApy": 4.147,
+        "baseStakingApy": 2.206,
+        "mevApy": 0.107,
+        "otherApy": 4.096,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 383,
+        "avgValidatorRank": 398,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1544,8 +1544,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 7.182,
-        "netApyAfterExit": -0.767
+        "priceImpactPct": 6.617,
+        "netApyAfterExit": -0.208
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1563,21 +1563,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.162059,
       "advertisedApy": null,
-      "realizedApy": 5.146,
+      "realizedApy": 5.148,
       "realizedApyBasis": "recent",
       "apyGap": null,
       "yieldTrend30d": 0.02,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": 0.027,
-        "otherApy": 0.619,
+        "otherApy": 0.621,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 514,
+        "avgValidatorRank": 510,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1593,8 +1593,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.288,
-        "netApyAfterExit": 4.858
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.148
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -1626,7 +1626,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 210,
+        "avgValidatorRank": 294,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1635,7 +1635,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 14.045,
+        "priceImpactPct": 13.521,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1668,7 +1668,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 224,
+        "avgValidatorRank": 286,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1677,7 +1677,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 3.223,
+        "priceImpactPct": 2.637,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1710,7 +1710,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 146,
+        "avgValidatorRank": 157,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1719,7 +1719,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.556,
+        "priceImpactPct": 0.167,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1761,7 +1761,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 20.955,
+        "priceImpactPct": 20.475,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1794,7 +1794,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 417,
+        "avgValidatorRank": 421,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1809,7 +1809,7 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.841,
+        "priceImpactPct": 0.238,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1842,7 +1842,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 356,
+        "avgValidatorRank": 315,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1851,7 +1851,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 5.878,
+        "priceImpactPct": 5.306,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1870,21 +1870,21 @@
       "feePct": 2.5,
       "exchangeRate": 1.250859,
       "advertisedApy": null,
-      "realizedApy": 5.227,
+      "realizedApy": 5.201,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.14,
+      "yieldTrend30d": 0.13,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
-        "mevApy": 0.077,
-        "otherApy": 2.97,
+        "baseStakingApy": 2.206,
+        "mevApy": 0.064,
+        "otherApy": 2.931,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 30,
+        "avgValidatorRank": 22,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1893,8 +1893,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 5.89,
-        "netApyAfterExit": -0.663
+        "priceImpactPct": 5.318,
+        "netApyAfterExit": -0.117
       },
       "auditCount": null,
       "launchDate": "2024-06-06",
@@ -1926,7 +1926,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 168,
+        "avgValidatorRank": 142,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -1935,7 +1935,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 7.071,
+        "priceImpactPct": 6.51,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1977,7 +1977,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 8.172,
+        "priceImpactPct": 7.614,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -1996,21 +1996,21 @@
       "feePct": 5,
       "exchangeRate": 1.147564,
       "advertisedApy": null,
-      "realizedApy": 9.35,
+      "realizedApy": 4.98,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 4.78,
+      "yieldTrend30d": 0.4,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.723,
-        "otherApy": 6.556,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.758,
+        "otherApy": 2.126,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 348,
+        "avgValidatorRank": 324,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2026,8 +2026,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.865,
-        "netApyAfterExit": 8.485
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.98
       },
       "auditCount": null,
       "launchDate": "2024-08-22",
@@ -2059,7 +2059,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 512,
+        "avgValidatorRank": 522,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2074,7 +2074,7 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.931,
+        "priceImpactPct": 0.083,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2107,7 +2107,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 386,
+        "avgValidatorRank": 438,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2116,7 +2116,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 33.169,
+        "priceImpactPct": 32.793,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2149,7 +2149,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 10,
+        "avgValidatorRank": 9,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2191,7 +2191,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 77,
+        "avgValidatorRank": 85,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2200,7 +2200,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 7.373,
+        "priceImpactPct": 6.811,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2219,21 +2219,21 @@
       "feePct": 0.04,
       "exchangeRate": 1.271551,
       "advertisedApy": null,
-      "realizedApy": 6.341,
+      "realizedApy": 6.337,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.114,
-        "mevApy": 0.012,
-        "otherApy": 4.215,
+        "baseStakingApy": 2.14,
+        "mevApy": 0.013,
+        "otherApy": 4.184,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 447,
+        "avgValidatorRank": 442,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2243,7 +2243,7 @@
       "exitCost": {
         "sampleSizeSol": 1000,
         "priceImpactPct": 0,
-        "netApyAfterExit": 6.341
+        "netApyAfterExit": 6.337
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2261,21 +2261,21 @@
       "feePct": 0,
       "exchangeRate": 1.310727,
       "advertisedApy": null,
-      "realizedApy": 6.742,
+      "realizedApy": 6.739,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.071,
-        "mevApy": 0.131,
-        "otherApy": 4.54,
+        "baseStakingApy": 2.096,
+        "mevApy": 0.125,
+        "otherApy": 4.518,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 480,
+        "avgValidatorRank": 454,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2284,8 +2284,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.136,
-        "netApyAfterExit": 5.606
+        "priceImpactPct": 0.285,
+        "netApyAfterExit": 6.454
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2303,22 +2303,22 @@
       "feePct": 5,
       "exchangeRate": 1.149109,
       "advertisedApy": null,
-      "realizedApy": 4.925,
+      "realizedApy": 4.929,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.17,
+      "yieldTrend30d": 0.18,
       "yieldSplit": {
-        "baseStakingApy": 2.129,
-        "mevApy": 0.094,
-        "otherApy": 2.702,
+        "baseStakingApy": 2.155,
+        "mevApy": 0.085,
+        "otherApy": 2.689,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
-        "validatorCount": 138,
+        "validatorCount": 137,
         "stakeConcentration": 0.014,
-        "avgValidatorRank": 225,
-        "delinquentValidatorCount": 0,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 1,
         "grade": "B",
         "isEstimate": true,
         "source": "rpc"
@@ -2332,8 +2332,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.105,
-        "netApyAfterExit": 3.82
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.929
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2351,14 +2351,14 @@
       "feePct": 6,
       "exchangeRate": 1.047532,
       "advertisedApy": null,
-      "realizedApy": 4.271,
+      "realizedApy": 4.452,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.47,
+      "yieldTrend30d": 0.93,
       "yieldSplit": {
-        "baseStakingApy": 2.005,
-        "mevApy": 0.005,
-        "otherApy": 2.261,
+        "baseStakingApy": 4.452,
+        "mevApy": 0,
+        "otherApy": 0,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -2375,7 +2375,7 @@
       "exitCost": {
         "sampleSizeSol": 1000,
         "priceImpactPct": 0,
-        "netApyAfterExit": 4.271
+        "netApyAfterExit": 4.452
       },
       "auditCount": null,
       "launchDate": "2025-06-17",
@@ -2393,38 +2393,38 @@
       "feePct": 5,
       "exchangeRate": 1.290721,
       "advertisedApy": null,
-      "realizedApy": 5.089,
+      "realizedApy": 5.118,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.4,
+      "yieldTrend30d": 0.46,
       "yieldSplit": {
-        "baseStakingApy": 2.114,
-        "mevApy": 0.067,
-        "otherApy": 2.908,
+        "baseStakingApy": 2.133,
+        "mevApy": 0.059,
+        "otherApy": 2.926,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 732,
-        "stakeConcentration": 0.093,
+        "stakeConcentration": 0.094,
         "avgValidatorRank": 334,
-        "delinquentValidatorCount": 30,
+        "delinquentValidatorCount": 33,
         "grade": "A",
         "isEstimate": true,
         "source": "rpc"
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 136619.46,
+          "Kamino": 136635.51,
           "Save": 224679.25
         },
-        "totalDeployed": 361298.71,
+        "totalDeployed": 361314.76,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.029,
-        "netApyAfterExit": 5.06
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.118
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2445,35 +2445,35 @@
       "realizedApy": 5.09,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.43,
+      "yieldTrend30d": 0.25,
       "yieldSplit": {
-        "baseStakingApy": 2.129,
-        "mevApy": 0.098,
-        "otherApy": 2.863,
+        "baseStakingApy": 2.154,
+        "mevApy": 0.094,
+        "otherApy": 2.842,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
-        "validatorCount": 631,
-        "stakeConcentration": 0.068,
+        "validatorCount": 630,
+        "stakeConcentration": 0.067,
         "avgValidatorRank": 320,
-        "delinquentValidatorCount": 3,
+        "delinquentValidatorCount": 4,
         "grade": "A",
         "isEstimate": true,
         "source": "rpc"
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 1268645.24,
-          "Save": 80019.29
+          "Kamino": 1270147.89,
+          "Save": 80026.98
         },
-        "totalDeployed": 1348664.53,
+        "totalDeployed": 1350174.87,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.026,
-        "netApyAfterExit": 5.064
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.09
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2491,14 +2491,14 @@
       "feePct": 7,
       "exchangeRate": 1.349217,
       "advertisedApy": null,
-      "realizedApy": 4.956,
+      "realizedApy": 4.962,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.16,
+      "yieldTrend30d": 0.18,
       "yieldSplit": {
-        "baseStakingApy": 2.123,
-        "mevApy": 0.08,
-        "otherApy": 2.753,
+        "baseStakingApy": 2.152,
+        "mevApy": 0.082,
+        "otherApy": 2.728,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -2506,7 +2506,7 @@
         "validatorCount": 221,
         "stakeConcentration": 0.021,
         "avgValidatorRank": 203,
-        "delinquentValidatorCount": 0,
+        "delinquentValidatorCount": 1,
         "grade": "B",
         "isEstimate": true,
         "source": "rpc"
@@ -2521,8 +2521,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.7,
-        "netApyAfterExit": 4.256
+        "priceImpactPct": 0.271,
+        "netApyAfterExit": 4.691
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2540,14 +2540,14 @@
       "feePct": 0,
       "exchangeRate": 1.511993,
       "advertisedApy": null,
-      "realizedApy": 6.256,
+      "realizedApy": 6.251,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 2.137,
+        "baseStakingApy": 2.162,
         "mevApy": 0.02,
-        "otherApy": 4.099,
+        "otherApy": 4.069,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -2555,7 +2555,7 @@
         "validatorCount": 2026,
         "stakeConcentration": 0.992,
         "avgValidatorRank": 307,
-        "delinquentValidatorCount": 2,
+        "delinquentValidatorCount": 3,
         "grade": "D",
         "isEstimate": true,
         "source": "rpc"
@@ -2563,8 +2563,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.858,
-        "netApyAfterExit": 5.398
+        "priceImpactPct": 0,
+        "netApyAfterExit": 6.251
       },
       "auditCount": null,
       "launchDate": "2024-05-28",
@@ -2582,14 +2582,14 @@
       "feePct": null,
       "exchangeRate": 1.276092,
       "advertisedApy": null,
-      "realizedApy": 8.953,
+      "realizedApy": 8.946,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": null,
-        "otherApy": 4.453,
+        "otherApy": 4.446,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -2603,7 +2603,11 @@
         "source": "rpc"
       },
       "deployment": null,
-      "exitCost": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 8.946
+      },
       "auditCount": null,
       "launchDate": "2024-05-29",
       "website": "https://www.edgevana.com"
@@ -2634,7 +2638,7 @@
       "decentralization": {
         "validatorCount": 2,
         "stakeConcentration": 1,
-        "avgValidatorRank": 63,
+        "avgValidatorRank": 43,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2643,7 +2647,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.072,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2676,8 +2680,8 @@
       "decentralization": {
         "validatorCount": 90,
         "stakeConcentration": 0.012,
-        "avgValidatorRank": 264,
-        "delinquentValidatorCount": 0,
+        "avgValidatorRank": 267,
+        "delinquentValidatorCount": 1,
         "grade": "B",
         "isEstimate": true,
         "source": "rpc"
@@ -2685,7 +2689,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.585,
+        "priceImpactPct": 0.251,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2704,21 +2708,21 @@
       "feePct": 10,
       "exchangeRate": 1.110411,
       "advertisedApy": null,
-      "realizedApy": 5.029,
+      "realizedApy": 4.807,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.44,
+      "yieldTrend30d": 0.21,
       "yieldSplit": {
-        "baseStakingApy": 2.18,
-        "mevApy": 0.143,
-        "otherApy": 2.706,
+        "baseStakingApy": 2.206,
+        "mevApy": 0.158,
+        "otherApy": 2.443,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 5,
-        "stakeConcentration": 0.591,
-        "avgValidatorRank": 392,
+        "stakeConcentration": 0.589,
+        "avgValidatorRank": 349,
         "delinquentValidatorCount": 0,
         "grade": "D",
         "isEstimate": true,
@@ -2727,15 +2731,15 @@
       "deployment": {
         "byProtocol": {
           "Kamino": 10915.87,
-          "Save": 168.38
+          "Save": 168.39
         },
-        "totalDeployed": 11084.25,
+        "totalDeployed": 11084.26,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.184,
-        "netApyAfterExit": 3.845
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.807
       },
       "auditCount": null,
       "launchDate": "2024-08-26",
@@ -2767,7 +2771,7 @@
       "decentralization": {
         "validatorCount": 2,
         "stakeConcentration": 0.668,
-        "avgValidatorRank": 218,
+        "avgValidatorRank": 180,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2809,7 +2813,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 193,
+        "avgValidatorRank": 180,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2818,7 +2822,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 4.049,
+        "priceImpactPct": 3.443,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2837,22 +2841,22 @@
       "feePct": 5,
       "exchangeRate": 1.092491,
       "advertisedApy": null,
-      "realizedApy": 4.926,
+      "realizedApy": 4.617,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.34,
+      "yieldTrend30d": -0.05,
       "yieldSplit": {
-        "baseStakingApy": 2.078,
-        "mevApy": 0.036,
-        "otherApy": 2.812,
+        "baseStakingApy": 2.104,
+        "mevApy": 0.042,
+        "otherApy": 2.471,
         "blockspaceApy": null,
         "isEstimate": true
       },
       "decentralization": {
         "validatorCount": 73,
         "stakeConcentration": 0.033,
-        "avgValidatorRank": 241,
-        "delinquentValidatorCount": 0,
+        "avgValidatorRank": 246,
+        "delinquentValidatorCount": 1,
         "grade": "B",
         "isEstimate": true,
         "source": "rpc"
@@ -2860,8 +2864,8 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.81,
-        "netApyAfterExit": 4.116
+        "priceImpactPct": 0.008,
+        "netApyAfterExit": 4.609
       },
       "auditCount": null,
       "launchDate": "2024-11-24",
@@ -2891,10 +2895,10 @@
         "isEstimate": true
       },
       "decentralization": {
-        "validatorCount": 50,
-        "stakeConcentration": 0.024,
-        "avgValidatorRank": 190,
-        "delinquentValidatorCount": 0,
+        "validatorCount": 46,
+        "stakeConcentration": 0.025,
+        "avgValidatorRank": 201,
+        "delinquentValidatorCount": 1,
         "grade": "B",
         "isEstimate": true,
         "source": "rpc"
@@ -2935,7 +2939,7 @@
       "decentralization": {
         "validatorCount": 3,
         "stakeConcentration": 1,
-        "avgValidatorRank": 516,
+        "avgValidatorRank": 517,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -2944,7 +2948,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.331,
+        "priceImpactPct": 0,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -2977,7 +2981,7 @@
       "decentralization": {
         "validatorCount": 4,
         "stakeConcentration": 0.316,
-        "avgValidatorRank": 490,
+        "avgValidatorRank": 462,
         "delinquentValidatorCount": 0,
         "grade": "C",
         "isEstimate": true,
@@ -3015,7 +3019,7 @@
       "decentralization": {
         "validatorCount": 68,
         "stakeConcentration": 0.054,
-        "avgValidatorRank": 240,
+        "avgValidatorRank": 241,
         "delinquentValidatorCount": 0,
         "grade": "B",
         "isEstimate": true,
@@ -3024,7 +3028,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.068,
+        "priceImpactPct": 0.291,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -3064,7 +3068,11 @@
         "source": "rpc"
       },
       "deployment": null,
-      "exitCost": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 100,
+        "netApyAfterExit": null
+      },
       "auditCount": null,
       "launchDate": "2025-06-07",
       "website": null
@@ -3095,7 +3103,7 @@
       "decentralization": {
         "validatorCount": 1,
         "stakeConcentration": 1,
-        "avgValidatorRank": 59,
+        "avgValidatorRank": 53,
         "delinquentValidatorCount": 0,
         "grade": "F",
         "isEstimate": true,
@@ -3104,7 +3112,7 @@
       "deployment": null,
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.587,
+        "priceImpactPct": 0.009,
         "netApyAfterExit": null
       },
       "auditCount": null,
@@ -3123,14 +3131,14 @@
       "feePct": null,
       "exchangeRate": 1.407837,
       "advertisedApy": null,
-      "realizedApy": 6.501,
+      "realizedApy": 6.496,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": null,
-        "otherApy": 2.001,
+        "otherApy": 1.996,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -3145,16 +3153,16 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 18663.05,
+          "Kamino": 18665.78,
           "Save": 925.33
         },
-        "totalDeployed": 19588.38,
+        "totalDeployed": 19591.11,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.148,
-        "netApyAfterExit": 6.353
+        "priceImpactPct": 0,
+        "netApyAfterExit": 6.496
       },
       "auditCount": null,
       "launchDate": "2024-06-07",
@@ -3172,12 +3180,12 @@
       "feePct": null,
       "exchangeRate": 1.219142,
       "advertisedApy": null,
-      "realizedApy": 3.783,
+      "realizedApy": 3.781,
       "realizedApyBasis": "lifetime",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
-        "baseStakingApy": 3.783,
+        "baseStakingApy": 3.781,
         "mevApy": null,
         "otherApy": 0,
         "blockspaceApy": null,
@@ -3201,8 +3209,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 1.554,
-        "netApyAfterExit": 2.229
+        "priceImpactPct": 1.023,
+        "netApyAfterExit": 2.758
       },
       "auditCount": null,
       "launchDate": "2024-06-07",
@@ -3220,14 +3228,14 @@
       "feePct": null,
       "exchangeRate": 1.376648,
       "advertisedApy": null,
-      "realizedApy": 5.617,
+      "realizedApy": 5.643,
       "realizedApyBasis": "recent",
       "apyGap": null,
-      "yieldTrend30d": 0.15,
+      "yieldTrend30d": 0.16,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": null,
-        "otherApy": 1.117,
+        "otherApy": 1.143,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -3242,16 +3250,16 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 235449.01,
-          "Save": 250110.07
+          "Kamino": 235457.57,
+          "Save": 250110.1
         },
-        "totalDeployed": 485559.08,
+        "totalDeployed": 485567.67,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.039,
-        "netApyAfterExit": 5.578
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.643
       },
       "auditCount": null,
       "launchDate": "2022-07-13",
@@ -3264,19 +3272,19 @@
       "logoUri": "https://arweave.net/0y-faXJ7pArc83FnXv8bNf_0wjloZcTrUBNnbEMJ9Cg",
       "type": "blockspace-yield",
       "issuer": "Raiku",
-      "tvlSol": 179623.3,
+      "tvlSol": 179675.62,
       "holders": null,
       "feePct": null,
-      "exchangeRate": 1.026568,
+      "exchangeRate": 1.026959,
       "advertisedApy": null,
-      "realizedApy": 4.69,
+      "realizedApy": 4.754,
       "realizedApyBasis": "measured",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": null,
-        "otherApy": 0.19,
+        "otherApy": 0.254,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -3291,15 +3299,15 @@
       },
       "deployment": {
         "byProtocol": {
-          "Kamino": 24286.92
+          "Kamino": 24296.18
         },
-        "totalDeployed": 24286.92,
+        "totalDeployed": 24296.18,
         "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0.771,
-        "netApyAfterExit": 3.919
+        "priceImpactPct": 0.092,
+        "netApyAfterExit": 4.662
       },
       "auditCount": null,
       "launchDate": "2026-05-12",
@@ -3307,12 +3315,12 @@
     }
   ],
   "nativeStaking": {
-    "grossApy": 2.18,
-    "medianCommissionPct": 0,
-    "netBaseApy": 2.18,
-    "medianMevApy": 0.051,
-    "totalApy": 2.231,
-    "validatorSample": 100,
-    "note": "Gross 2.18% measured on-chain; median commission 0.0% over 100 high-stake validators; MEV median over 532 measured validators."
+    "grossApy": 2.206,
+    "medianCommissionPct": 3,
+    "netBaseApy": 2.14,
+    "medianMevApy": 0.053,
+    "totalApy": 2.193,
+    "validatorSample": 122,
+    "note": "Gross 2.21% measured on-chain; median commission 3.0% over 122 high-stake validators; MEV median over 531 measured validators."
   }
 }
