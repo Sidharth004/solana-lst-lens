@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:59:00.127Z",
+  "updatedAt": "2026-12-19T13:41:50.348Z",
   "epoch": null,
   "lstCount": 76,
   "status": "ok",
@@ -14,7 +14,7 @@
     },
     "stakewiz": {
       "ok": true,
-      "note": "674 validators"
+      "note": "675 validators"
     },
     "defillama": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "defillamaYields": {
       "ok": true,
-      "note": "37 APY bootstraps"
+      "note": "38 APY bootstraps"
     },
     "rpc": {
       "ok": true,
@@ -34,11 +34,11 @@
     },
     "jitoTips": {
       "ok": true,
-      "note": "532 validators, epochs 1116/1115/1114"
+      "note": "532 validators, epochs 1117/1116/1115"
     },
     "inflation": {
       "ok": true,
-      "note": "742 validators, gross 2.16% from 336 gauges, epoch 1116"
+      "note": "778 validators, gross 2.16% from 343 gauges, epoch 1117"
     },
     "jupiterMeta": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "jupiter": {
       "ok": true,
-      "note": "74/76 exit quotes"
+      "note": "75/76 exit quotes"
     }
   }
 }
