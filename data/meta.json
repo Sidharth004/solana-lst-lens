@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:48:12.261Z",
+  "updatedAt": "2026-12-27T03:16:56.292Z",
   "epoch": null,
   "lstCount": 76,
   "status": "ok",
@@ -14,7 +14,7 @@
     },
     "stakewiz": {
       "ok": true,
-      "note": "677 validators"
+      "note": "678 validators"
     },
     "defillama": {
       "ok": true,
@@ -34,11 +34,11 @@
     },
     "jitoTips": {
       "ok": true,
-      "note": "531 validators, epochs 1123/1122/1121"
+      "note": "533 validators, epochs 1124/1123/1122"
     },
     "inflation": {
       "ok": true,
-      "note": "456 validators, gross 2.13% from 253 gauges, epoch 1123"
+      "note": "374 validators, gross 2.14% from 184 gauges, epoch 1124"
     },
     "jupiterMeta": {
       "ok": true,
@@ -46,7 +46,7 @@
     },
     "jupiter": {
       "ok": true,
-      "note": "73/76 exit quotes"
+      "note": "75/76 exit quotes"
     }
   }
 }
