@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T14:56:20.913Z",
+  "updatedAt": "2026-12-27T20:15:37.354Z",
   "epoch": null,
-  "lstCount": 76,
-  "status": "ok",
+  "lstCount": 1,
+  "status": "partial",
   "sources": {
     "sanctum": {
-      "ok": true,
-      "note": "75/245 LSTs above 1000 SOL TVL"
+      "ok": false,
+      "note": "LST registry empty/unavailable"
     },
     "extra": {
       "ok": true,
@@ -26,27 +26,27 @@
     },
     "rpc": {
       "ok": true,
-      "note": "33/33 validator lists resolved"
+      "note": "no multi-validator pools"
     },
     "poolFees": {
       "ok": true,
-      "note": "68/72 pool fees"
+      "note": "no SPL pools"
     },
     "jitoTips": {
-      "ok": true,
-      "note": "533 validators, epochs 1124/1123/1122"
+      "ok": false,
+      "note": "0 validators, epochs 1124/1123/1122"
     },
     "inflation": {
-      "ok": true,
-      "note": "662 validators, gross 2.13% from 251 gauges, epoch 1124"
+      "ok": false,
+      "note": "0 validators, gross 2.13% from 104 gauges, epoch 1124"
     },
     "jupiterMeta": {
       "ok": true,
-      "note": "76/76 resolved"
+      "note": "1/1 resolved"
     },
     "jupiter": {
       "ok": true,
-      "note": "75/76 exit quotes"
+      "note": "1/1 exit quotes"
     }
   }
 }
