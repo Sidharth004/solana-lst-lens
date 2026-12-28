@@ -1,7 +1,3294 @@
 {
-  "updatedAt": "2026-12-27T20:15:37.354Z",
+  "updatedAt": "2026-12-28T03:47:52.924Z",
   "epoch": null,
   "lsts": [
+    {
+      "symbol": "dumSOL",
+      "mint": "cPQPBN7WubB3zyQDpzTK2ormx1BMdAym9xkrYUJsctm",
+      "name": "Dum Staked SOL",
+      "logoUri": "https://arweave.net/TZferu00LMEEmXe9iCHQYu9OGDzw5LmU0leiwP3FQLk",
+      "type": "single-validator",
+      "issuer": "Dum",
+      "tvlSol": 1224358.91,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.027942,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-10-13",
+      "website": null
+    },
+    {
+      "symbol": "orcaSOL",
+      "mint": "orcaSo6gzWvvXvAHVJQVrxWmHepCcGp7swVX1yTBuoJ",
+      "name": "Orca Staked SOL",
+      "logoUri": "https://arweave.net/Qt786Bfm-kZWDwX2tCodPi1rmUyJsd0bGaUI_xaUKIM",
+      "type": "single-validator",
+      "issuer": "Orca",
+      "tvlSol": 1219.52,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.036211,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 3,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 3.138,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-09-23",
+      "website": null
+    },
+    {
+      "symbol": "genSOL",
+      "mint": "genMsDWwH9WuuosGJyfEi4yn9rDc1boG6TNafMfFc43",
+      "name": "Genesis Toby Staked SOL",
+      "logoUri": "https://arweave.net/LfBU6ya0StrlnbnbnN0bDT2MExeiwg2EF9JntU9sxB8",
+      "type": "single-validator",
+      "issuer": "Genesis Toby",
+      "tvlSol": 3362.81,
+      "holders": null,
+      "feePct": 15,
+      "exchangeRate": 1.032527,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.822,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-09-05",
+      "website": null
+    },
+    {
+      "symbol": "GTSOL",
+      "mint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+      "name": "Gate Wrapped SOL",
+      "logoUri": "https://arweave.net/3h5EhmHcesVLbtqkAkGP3DzxNaW8Zde7RyKEvI4Atm0",
+      "type": "single-validator",
+      "issuer": "Gate Wrapped",
+      "tvlSol": 561803.56,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.039458,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 39,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.551,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-08-21",
+      "website": null
+    },
+    {
+      "symbol": "gotmSOL",
+      "mint": "gotMd6mpiWE4RWTv3eH3SrYjAXpxkQiZYY1zFKCNRq9",
+      "name": "GOTM Staked SOL",
+      "logoUri": "https://arweave.net/vktdTiO4C8Kd7JXCioFuWxPaGzHTgCGfxAqp8_syHJQ",
+      "type": "multi-validator",
+      "issuer": "GOTM",
+      "tvlSol": 1581.07,
+      "holders": null,
+      "feePct": 27.5,
+      "exchangeRate": 1.027368,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 115,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-09-01",
+      "website": null
+    },
+    {
+      "symbol": "PSOL",
+      "mint": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+      "name": "Phantom Staked SOL",
+      "logoUri": "https://assets.phantom.app/assets/metadata/PSOL.png",
+      "type": "multi-validator",
+      "issuer": "Phantom",
+      "tvlSol": 1447070.51,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.073631,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 514,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 23013.66
+        },
+        "totalDeployed": 23013.66,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-03-26",
+      "website": null
+    },
+    {
+      "symbol": "mpSOL",
+      "mint": "MpsoLp1YBDqeiuSrVrYH4DoAGJ3myAMmMy6crYNVSTo",
+      "name": "MoonPay Staked SOL",
+      "logoUri": "https://ih7bjzvm63tikcihhsjs62gsckvvivnp6sqzrcb5ch7aqjvwsycq.arweave.net/Qf4U5qz25oUJBzyTL2jSEqtUVa_0oZiIPRH-CCa2lgU",
+      "type": "single-validator",
+      "issuer": "MoonPay",
+      "tvlSol": 12780.52,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.055458,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.15,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-05-21",
+      "website": null
+    },
+    {
+      "symbol": "chSOL",
+      "mint": "chSoLyETGSZpdpAk4TKfRWw5kyuHkzt5WaQ2kiJYJun",
+      "name": "Chive Staked SOL",
+      "logoUri": "https://arweave.net/AjN_vG5K_Z5Xjm57UmEXOK6nl1XJIW1GnNKmmCh9k1k",
+      "type": "single-validator",
+      "issuer": "Chive",
+      "tvlSol": 1692.9,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.145263,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 29,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-05-14",
+      "website": null
+    },
+    {
+      "symbol": "MonkeSOL",
+      "mint": "MonkeD3uUj5c1w5tW8tJeTe5fX1jkpkdtD3dTibnidx",
+      "name": "MonkeDAO Staked SOL",
+      "logoUri": "https://fzu6dgxlin6o6ql72lompima7juck4g5nli44yk4monpkmsnhqua.arweave.net/LmnhmutDfO9Bf9Lcx6GA-mglcN1q0c5hXGOa9TJNPCg",
+      "type": "single-validator",
+      "issuer": "MonkeDAO",
+      "tvlSol": 1615.44,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.066238,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-04-08",
+      "website": null
+    },
+    {
+      "symbol": "RoXSOL",
+      "mint": "roxDFxTFHufJBFy3PgzZcgz6kwkQNPZpi9RfpcAv4bu",
+      "name": "RockawayX SOL",
+      "logoUri": "https://skvhuly6ck4wrxttavfrh4462xjwm55y6f3p3jsko4mfv7dpjk4q.arweave.net/kqp6Lx4SuWjecwVLE_Oe1dNmd7jxdv2mSncYWvxvSrk",
+      "type": "single-validator",
+      "issuer": "RockawayX",
+      "tvlSol": 16767.35,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.276669,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 291,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 100,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-03-04",
+      "website": null
+    },
+    {
+      "symbol": "bpSOL",
+      "mint": "BPSoLzmLQn47EP5aa7jmFngRL8KC3TWAeAwXwZD8ip3P",
+      "name": "Backpack Staked SOL",
+      "logoUri": "https://bpsol.s3.us-west-1.amazonaws.com/bpSOL.png",
+      "type": "single-validator",
+      "issuer": "Backpack",
+      "tvlSol": 52796.87,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.094076,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 239,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-21",
+      "website": null
+    },
+    {
+      "symbol": "BulkSOL",
+      "mint": "BULKoNSGzxtCqzwTvg5hFJg8fx6dqZRScyXe5LYMfxrn",
+      "name": "BULK Staked SOL",
+      "logoUri": "https://arweave.net/rkggtSA6GAA_nDd2-oXgwJIDWiEw0YcJLBz95I4ERek",
+      "type": "multi-validator",
+      "issuer": "BULK",
+      "tvlSol": 127997.54,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.079104,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.415,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-22",
+      "website": null
+    },
+    {
+      "symbol": "iASOL",
+      "mint": "HALALGvdNJ8u1J3uFFSsba1tyYPRF3vnYfCQ3CpJasfD",
+      "name": "inshAllah SOL",
+      "logoUri": "https://xuc3mbv42u5h53lqxv3dmanqs7rexotek3jedpy6wb2yjhgadsvq.arweave.net/vQW2BrzVOn7tcL12NgGwl-JLumRW0kG_HrB1hJzAHKs",
+      "type": "single-validator",
+      "issuer": "inshAllah",
+      "tvlSol": 19735.73,
+      "holders": null,
+      "feePct": 10,
+      "exchangeRate": 1.091947,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.452,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-22",
+      "website": null
+    },
+    {
+      "symbol": "sfSOL",
+      "mint": "sctmadV2fcLtrxjzYhTZzwAGjXUXKtYSBrrM36EtdcY",
+      "name": "Staking Facilities Staked SOL",
+      "logoUri": "https://qhjltejk67zo6ukqnzawkds5mqox6qudob5ihyy6rjg4fmrvc5oq.arweave.net/gdK5kSr38u9RUG5BZQ5dZB1_QoNweoPjHopNwrI1F10",
+      "type": "single-validator",
+      "issuer": "Facilities",
+      "tvlSol": 22591.35,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.080257,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 479,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-18",
+      "website": null
+    },
+    {
+      "symbol": "honestSOL",
+      "mint": "sctmWXGT7L75psrUHV2xxyTQKndE7ZcCQRHy2z6D5ER",
+      "name": "honestSOL",
+      "logoUri": "https://pbs.twimg.com/profile_images/1888100598412709888/51244Jr1_400x400.jpg",
+      "type": "single-validator",
+      "issuer": "honestSOL",
+      "tvlSol": 1777.4,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.080659,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 228,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.074,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-25",
+      "website": null
+    },
+    {
+      "symbol": "sctmSOL",
+      "mint": "sctmAy9zFfZznZUWxEMgGtF6PHZ3gwoiCGcfwRua1AZ",
+      "name": "Sanctum Staked SOL",
+      "logoUri": "https://solana-validator-website-italo-casas.vercel.app/sanctum.png",
+      "type": "single-validator",
+      "issuer": "Sanctum",
+      "tvlSol": 1795696.08,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.090763,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.412,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-03-10",
+      "website": null
+    },
+    {
+      "symbol": "dfdvSOL",
+      "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+      "name": "DeFi Development Corp Staked SOL",
+      "logoUri": "https://pbs.twimg.com/profile_images/1897064824317861888/I02i5oX3_400x400.jpg",
+      "type": "single-validator",
+      "issuer": "DeFi Development Corp",
+      "tvlSol": 741253.37,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.076215,
+      "advertisedApy": null,
+      "realizedApy": 4.948,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.04,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.022,
+        "otherApy": 2.791,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 480,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 558039.33
+        },
+        "totalDeployed": 558039.33,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.948
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-16",
+      "website": null
+    },
+    {
+      "symbol": "JupSOL",
+      "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+      "name": "Jupiter Staked SOL",
+      "logoUri": "https://static.jup.ag/jupSOL/icon.png",
+      "type": "multi-validator",
+      "issuer": "Jupiter",
+      "tvlSol": 5034715.91,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.183945,
+      "advertisedApy": null,
+      "realizedApy": 5.167,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.03,
+      "yieldSplit": {
+        "baseStakingApy": 2.025,
+        "mevApy": 0.011,
+        "otherApy": 3.131,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 8,
+        "stakeConcentration": 0.715,
+        "avgValidatorRank": 468,
+        "delinquentValidatorCount": 1,
+        "grade": "D",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 435578.73,
+          "Save": 15704.46
+        },
+        "totalDeployed": 451283.19,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.167
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://jup.ag/"
+    },
+    {
+      "symbol": "phaseSOL",
+      "mint": "phaseZSfPxTDBpiVb96H4XFSD8xHeHxZre5HerehBJG",
+      "name": "Phase Labs SOL",
+      "logoUri": "https://raw.githubusercontent.com/phaselabscrypto/.github/main/profile/public/phaseSOL.png",
+      "type": "multi-validator",
+      "issuer": "Phase Labs",
+      "tvlSol": 8379.78,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.157566,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 94,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.62,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "iceSOL",
+      "mint": "iceSdwqztAQFuH6En49HWwMxwthKMnGzLFQcMN3Bqhj",
+      "name": "iceSOL",
+      "logoUri": "https://arweave.net/vIJdshKQBC9cE8V190WgRhYqdjb8HhUJAMmP69gvAFI",
+      "type": "multi-validator",
+      "issuer": "iceSOL",
+      "tvlSol": 1568.83,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.104989,
+      "advertisedApy": null,
+      "realizedApy": 3.803,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.009,
+        "otherApy": 1.766,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 280,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 4.214,
+        "netApyAfterExit": -0.411
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "uptSOL",
+      "mint": "uPtSoL2qszk4SuPHNE2zqk1gDtqCq21ZE1yZCqvFTqq",
+      "name": "UpRock SOL",
+      "logoUri": "https://raw.githubusercontent.com/uprockcom/upt-sol/main/logo.png",
+      "type": "multi-validator",
+      "issuer": "UpRock",
+      "tvlSol": 2812.83,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.001018,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 512,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.47,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-07-30",
+      "website": null
+    },
+    {
+      "symbol": "definSOL",
+      "mint": "DEF1NXSZ8Th9n28hYBayrFtx9bj1EwwTiy3mhHEB9oyA",
+      "name": "Definity Staked SOL",
+      "logoUri": "https://hv4gxzchk24cqfezebn3ujjz6oy2kbtztv5vghn6kpbkjc3vg4rq.arweave.net/n3W2lUNPCJpX9WXjXEl0Tx0hB57BvioKUG8pixx1A4o",
+      "type": "multi-validator",
+      "issuer": "Definity",
+      "tvlSol": 263720.26,
+      "holders": null,
+      "feePct": 7.5,
+      "exchangeRate": 1.079725,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 39,
+        "stakeConcentration": 0.082,
+        "avgValidatorRank": 236,
+        "delinquentValidatorCount": 1,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.151,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-01-28",
+      "website": null
+    },
+    {
+      "symbol": "pathSOL",
+      "mint": "pathdXw4He1Xk3eX84pDdDZnGKEme3GivBamGCVPZ5a",
+      "name": "Pathfinders SOL",
+      "logoUri": "https://raw.githubusercontent.com/igneous-labs/lst-offchain-metadata/master/pathSOL/pathSOL.png",
+      "type": "multi-validator",
+      "issuer": "Pathfinders",
+      "tvlSol": 2287.1,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.013891,
+      "advertisedApy": null,
+      "realizedApy": 0.511,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 0.511,
+        "mevApy": 0,
+        "otherApy": 0,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 226,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.258,
+        "netApyAfterExit": -1.747
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "portalsSOL",
+      "mint": "prt1sxymaSoH5R6ZFyAnmMrqp9XbuyDXbBWnHg3XuLJ",
+      "name": "Portals SOL",
+      "logoUri": "https://i.ibb.co/tM2ZBq1X/portals-SOL.png",
+      "type": "multi-validator",
+      "issuer": "Portals",
+      "tvlSol": 1166.62,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.039445,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.069,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-07-25",
+      "website": null
+    },
+    {
+      "symbol": "hyloSOL+",
+      "mint": "hy1opf2bqRDwAxoktyWAj6f3UpeHcLydzEdKjMYGs2u",
+      "name": "Hylo SOL Plus",
+      "logoUri": "https://i.ibb.co/GfsbDVQK/hylo-SOLPlus.png",
+      "type": "multi-validator",
+      "issuer": "Hylo Plus",
+      "tvlSol": 14818.37,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.000004,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 65,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-07-25",
+      "website": null
+    },
+    {
+      "symbol": "hyloSOL",
+      "mint": "hy1oXYgrBW6PVcJ4s6s2FKavRdwgWTXdfE69AxT7kPT",
+      "name": "Hylo Staked SOL",
+      "logoUri": "https://i.ibb.co/bgScQbGF/hyloSOL.png",
+      "type": "multi-validator",
+      "issuer": "Hylo",
+      "tvlSol": 203260.63,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.051868,
+      "advertisedApy": null,
+      "realizedApy": 6.362,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.69,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.076,
+        "otherApy": 4.151,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 65,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.015,
+        "netApyAfterExit": 6.347
+      },
+      "auditCount": null,
+      "launchDate": "2025-07-25",
+      "website": null
+    },
+    {
+      "symbol": "proSOL",
+      "mint": "jucy5XJ76pHVvtPZb5TKRcGQExkwit2P5s4vY8UzmpC",
+      "name": "ProStaking SOL",
+      "logoUri": "https://bafybeigaa3mbr4qe4hgc55e6srfliawtzdebrs3lrieas63dfc4vdyhiii.ipfs.w3s.link/ProStaking-CircleMark-360px.png",
+      "type": "single-validator",
+      "issuer": "ProStaking",
+      "tvlSol": 17381.06,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.185469,
+      "advertisedApy": null,
+      "realizedApy": 5.97,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.014,
+        "otherApy": 3.928,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 162,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.97
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "bonkSOL",
+      "mint": "BonK1YhkXEGLZzwtcvRTip3gAL9nCeQD7ppZBLXhtTs",
+      "name": "bonkSOL",
+      "logoUri": "https://arweave.net/ms-FdIyJ8TxEJOb2SAYhfyrLop7TDrCEjD-I-oIl5u4",
+      "type": "single-validator",
+      "issuer": "bonkSOL",
+      "tvlSol": 190739.01,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.175801,
+      "advertisedApy": null,
+      "realizedApy": 5.088,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.23,
+      "yieldSplit": {
+        "baseStakingApy": 2.071,
+        "mevApy": null,
+        "otherApy": 3.017,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 55786.58,
+          "Save": 50.17
+        },
+        "totalDeployed": 55836.75,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.088
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "dSOL",
+      "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+      "name": "Drift Staked SOL",
+      "logoUri": "https://drift-public.s3.eu-central-1.amazonaws.com/dSOL.svg",
+      "type": "single-validator",
+      "issuer": "Drift",
+      "tvlSol": 2785442.91,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.189701,
+      "advertisedApy": null,
+      "realizedApy": 5.202,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.18,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.016,
+        "otherApy": 3.051,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 335,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 1082833.96
+        },
+        "totalDeployed": 1082833.96,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.202
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://www.drift.foundation/"
+    },
+    {
+      "symbol": "compassSOL",
+      "mint": "Comp4ssDzXcLeu2MnLuGNNFC4cmLPMng8qWHPvzAMU1h",
+      "name": "Compass SOL",
+      "logoUri": "https://solanacompass.com/compass.png",
+      "type": "single-validator",
+      "issuer": "Compass",
+      "tvlSol": 3154.34,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.178746,
+      "advertisedApy": null,
+      "realizedApy": 5.844,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.01,
+        "otherApy": 3.699,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 307,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.844
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "picoSOL",
+      "mint": "picobAEvs6w7QEknPce34wAE4gknZA9v5tTonnmHYdX",
+      "name": "picoSOL",
+      "logoUri": "https://arweave.net/zR2ZKXpwmG4hMpqhGXlvz-B7PMs34cXxVb2gC1DmlDo",
+      "type": "single-validator",
+      "issuer": "picoSOL",
+      "tvlSol": 38367.17,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.19559,
+      "advertisedApy": null,
+      "realizedApy": 4.747,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.83,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.037,
+        "otherApy": 2.682,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 399,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 4851.73
+        },
+        "totalDeployed": 4851.73,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.266,
+        "netApyAfterExit": 3.481
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "clockSOL",
+      "mint": "GRJQtWwdJmp5LLpy8JWjPgn5FnLyqSJGNhn5ZnCTFUwM",
+      "name": "Overclock SOL",
+      "logoUri": "https://raw.githubusercontent.com/Overclock-Validator/assets/main/img.png",
+      "type": "single-validator",
+      "issuer": "Overclock",
+      "tvlSol": 1398.3,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.211477,
+      "advertisedApy": null,
+      "realizedApy": 7.118,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.007,
+        "otherApy": 4.976,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 77,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.111,
+        "netApyAfterExit": 5.007
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "hubSOL",
+      "mint": "HUBsveNpjo5pWqNkH57QzxjQASdTVXcSK7bVKTSZtcSX",
+      "name": "SolanaHub staked SOL",
+      "logoUri": "https://arweave.net/RI0OfNg4Ldn5RRdOp9lE60NqUmweGtJxF5N8JjU_Y0k",
+      "type": "single-validator",
+      "issuer": "SolanaHub",
+      "tvlSol": 6525.04,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.171934,
+      "advertisedApy": null,
+      "realizedApy": 5.851,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.051,
+        "otherApy": 3.772,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 180,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 297.94,
+          "Save": 1697.05
+        },
+        "totalDeployed": 1994.99,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.196,
+        "netApyAfterExit": 5.655
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://hubra.app/"
+    },
+    {
+      "symbol": "strongSOL",
+      "mint": "strng7mqqc1MBJJV6vMzYbEqnwVGvKKGKedeCvtktWA",
+      "name": "Stronghold LST",
+      "logoUri": "https://shdw-drive.genesysgo.net/CqCTE2k6ext17JLE7EFk6pXAznS7m1rLJaN9nHxUAwpc/stronghold.png",
+      "type": "single-validator",
+      "issuer": "Stronghold LST",
+      "tvlSol": 62974.59,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.177468,
+      "advertisedApy": null,
+      "realizedApy": 5.084,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.08,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.057,
+        "otherApy": 2.999,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 115,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 23304.51
+        },
+        "totalDeployed": 23304.51,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.084
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "lanternSOL",
+      "mint": "LnTRntk2kTfWEY6cVB8K9649pgJbt6dJLS1Ns1GZCWg",
+      "name": "Lantern Staked SOL",
+      "logoUri": "https://arweave.net/juI8rxciTff6pljaDiXMEq5klSOngQol_8lvyokGGwY",
+      "type": "single-validator",
+      "issuer": "Lantern",
+      "tvlSol": 50029.05,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.21207,
+      "advertisedApy": null,
+      "realizedApy": 5.423,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.17,
+      "yieldSplit": {
+        "baseStakingApy": 2.05,
+        "mevApy": 0.034,
+        "otherApy": 3.339,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 131,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 20867.85
+        },
+        "totalDeployed": 20867.85,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.993,
+        "netApyAfterExit": 4.43
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "pumpkinSOL",
+      "mint": "pumpkinsEq8xENVZE6QgTS93EN4r9iKvNxNALS1ooyp",
+      "name": "Pumpkin's Staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/bartenbach/pumpkins_pool/main/assets/img/pumpkintoken.png",
+      "type": "single-validator",
+      "issuer": "Pumpkin's",
+      "tvlSol": 1578.08,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.180262,
+      "advertisedApy": null,
+      "realizedApy": 6.316,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.063,
+        "otherApy": 4.118,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 279,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 4.034,
+        "netApyAfterExit": 2.282
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "hSOL",
+      "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+      "name": "Helius Staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/igneous-labs/lst-offchain-metadata/master/hSOL/hSOL.png",
+      "type": "single-validator",
+      "issuer": "Helius",
+      "tvlSol": 642275.55,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.162059,
+      "advertisedApy": null,
+      "realizedApy": 5.087,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.04,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.016,
+        "otherApy": 2.936,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 516,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 155812.95,
+          "Save": 748.17
+        },
+        "totalDeployed": 156561.12,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 5.087
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "camaoSOL",
+      "mint": "camaK1kryp4KJ2jS1HDiZuxmK7S6dyEtr9DA7NsuAAB",
+      "name": "camaoSOL",
+      "logoUri": "https://arweave.net/ifjpBZbaiieeDI7hIkVBpwNxaeaJxxYHzRpxJgsosf8",
+      "type": "single-validator",
+      "issuer": "camaoSOL",
+      "tvlSol": 1635.85,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.19729,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 132,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.64,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": null
+    },
+    {
+      "symbol": "digitSOL",
+      "mint": "D1gittVxgtszzY4fMwiTfM4Hp7uL5Tdi1S9LYaepAUUm",
+      "name": "digitSOL",
+      "logoUri": "https://arweave.net/EU5JKGGQEQ3Rwj-LrFJdh7GhSBFoQ4TYvoDnmdZ0FcE",
+      "type": "single-validator",
+      "issuer": "digitSOL",
+      "tvlSol": 3047.13,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.197428,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 332,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 4.553,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": null
+    },
+    {
+      "symbol": "digitalSOL",
+      "mint": "3bfv2scCdbvumVBc3Sar5QhYXx7Ecsi8EFF2akjxe329",
+      "name": "digitalSOL",
+      "logoUri": "https://shdw-drive.genesysgo.net/3y9qiDjVtv8xcWsgad8zULmsqg8PLusetN55PdqtLhyr/tokenlogo2.png",
+      "type": "single-validator",
+      "issuer": "digitalSOL",
+      "tvlSol": 3274.42,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.213537,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 159,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.575,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": null
+    },
+    {
+      "symbol": "dualSOL",
+      "mint": "DUAL6T9pATmQUFPYmrWq2BkkGdRxLtERySGScYmbHMER",
+      "name": "Dual SOL",
+      "logoUri": "https://www.dual.finance/images/token-logos/dualSOL.svg",
+      "type": "single-validator",
+      "issuer": "Dual",
+      "tvlSol": 2453.34,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.146273,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.829,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": null
+    },
+    {
+      "symbol": "haSOL",
+      "mint": "haSo1Vz5aTsqEnz8nisfnEsipvbAAWpgzRDh2WhhMEh",
+      "name": "Hanabi Staked SOL",
+      "logoUri": "https://shdw-drive.genesysgo.net/HjUWneFfxDo1WLdTSi8cngmyZMJHbGqt68iQ1LXJitES/firework_solana_512px.png",
+      "type": "single-validator",
+      "issuer": "Hanabi",
+      "tvlSol": 65454.8,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.229629,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 400,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Save": 7622.84
+        },
+        "totalDeployed": 7622.84,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": null
+    },
+    {
+      "symbol": "hausSOL",
+      "mint": "HausGKcq9G9zM3azwNmgZyzUvYeeqR8h8663PmZpxuDj",
+      "name": "StakeHaus Staked SOL",
+      "logoUri": "https://uqdeavtqqopuojyfesy44m54bi3lxfp4gqodt2zutdpdeboilnoa.arweave.net/pAZAVnCDn0cnBSSxzjO8Cja7lfw0HDnrNJjeMgXIW1w",
+      "type": "single-validator",
+      "issuer": "StakeHaus",
+      "tvlSol": 7907.22,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.161392,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 306,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-03",
+      "website": null
+    },
+    {
+      "symbol": "rkSOL",
+      "mint": "EPCz5LK372vmvCkZH3HgSuGNKACJJwwxsofW6fypCPZL",
+      "name": "Starke Staked SOL",
+      "logoUri": "https://r44mixlzslkraelqcaoex6226bmz4mcglehjauf7r33aqosl7cxa.arweave.net/jzjEXXmS1RARcBAcS_ta8FmeMEZZDpBQv472CDpL-K4",
+      "type": "single-validator",
+      "issuer": "Starke",
+      "tvlSol": 11089.29,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.250859,
+      "advertisedApy": null,
+      "realizedApy": 5.02,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.01,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.078,
+        "otherApy": 2.807,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 17,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.155,
+        "netApyAfterExit": 2.865
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-06",
+      "website": "https://starkevalidator.com"
+    },
+    {
+      "symbol": "fuseSOL",
+      "mint": "fuseYvhNJbSzdDByyTCrLcogsoNwAviB1WeewhbqgFc",
+      "name": "Fuse Staked SOL",
+      "logoUri": "https://fusesol.nyc3.digitaloceanspaces.com/fuseSOL.png",
+      "type": "single-validator",
+      "issuer": "Fuse",
+      "tvlSol": 3081.27,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.142834,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 127,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.827,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-02",
+      "website": null
+    },
+    {
+      "symbol": "mangoSOL",
+      "mint": "MangmsBgFqJhW4cLUR9LxfVgMboY1xAoP8UUBiWwwuY",
+      "name": "Mango SOL",
+      "logoUri": "https://mango.markets/images/tokens/mangoSOL.svg",
+      "type": "single-validator",
+      "issuer": "Mango",
+      "tvlSol": 20514.84,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.145873,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 4.786,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-11",
+      "website": null
+    },
+    {
+      "symbol": "bbSOL",
+      "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+      "name": "BybitSOL",
+      "logoUri": "https://static.bymj.io/web3/staking/bbsol/bbsol2.png",
+      "type": "single-validator",
+      "issuer": "BybitSOL",
+      "tvlSol": 1157420.65,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.147564,
+      "advertisedApy": null,
+      "realizedApy": 4.59,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.36,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.104,
+        "otherApy": 2.458,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 339,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 69.72,
+          "Save": 77.71
+        },
+        "totalDeployed": 147.43,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.526,
+        "netApyAfterExit": 3.064
+      },
+      "auditCount": null,
+      "launchDate": "2024-08-22",
+      "website": null
+    },
+    {
+      "symbol": "CDCSOL",
+      "mint": "CDCSoLckzozyktpAp9FWT3w92KFJVEUxAU7cNu2Jn3aX",
+      "name": "Crypto.com Staked SOL",
+      "logoUri": "https://arweave.net/12xEvVVvGFM5n5U6ILXdShlLtUJOT1gUQTlSy8sGybg",
+      "type": "single-validator",
+      "issuer": "Crypto.com",
+      "tvlSol": 51422.55,
+      "holders": null,
+      "feePct": 20,
+      "exchangeRate": 1.090793,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 521,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 78.22
+        },
+        "totalDeployed": 78.22,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-01-07",
+      "website": null
+    },
+    {
+      "symbol": "vybeSOL",
+      "mint": "vybe5DgwzGdvJMi4oH7TiQpubJd4QSDuGmbvWfACeb8",
+      "name": "Vybe Staked SOL",
+      "logoUri": "https://static.vybenetwork.com/VybeSOL.svg",
+      "type": "single-validator",
+      "issuer": "Vybe",
+      "tvlSol": 1460.39,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.088104,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 403,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 100,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-01-14",
+      "website": null
+    },
+    {
+      "symbol": "pawSOL",
+      "mint": "PawsoLz4VaXjb9jFTp1UF6qvYQ2qmxipZuRJuG16sVq",
+      "name": "Paw SOL",
+      "logoUri": "https://arweave.net/r3LNyiCfKcVLMnACWF7RcDALpdOkZWG9ERss9dbH5UE",
+      "type": "single-validator",
+      "issuer": "Paw",
+      "tvlSol": 4389.8,
+      "holders": null,
+      "feePct": 2.5,
+      "exchangeRate": 1.104805,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 31,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 100,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-02-05",
+      "website": null
+    },
+    {
+      "symbol": "nxSOL",
+      "mint": "sctmTAsDn4tLUcemqoqYijfuRkiEfAMPi84PNq2EueR",
+      "name": "Nansen Staked SOL",
+      "logoUri": "https://arweave.net/yIhHVanYDPbqPtBz2dx3Ew8kvY0GWUk9Et3u3ukjgms",
+      "type": "single-validator",
+      "issuer": "Nansen",
+      "tvlSol": 22364.05,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.069822,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 75,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "single"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 33.3
+        },
+        "totalDeployed": 33.3,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 4.236,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-03-30",
+      "website": null
+    },
+    {
+      "symbol": "cgntSOL",
+      "mint": "CgnTSoL3DgY9SFHxcLj6CgCgKKoTBr6tp4CPAEWy25DE",
+      "name": "Cogent SOL",
+      "logoUri": "https://cogent-cogs.s3.us-west-2.amazonaws.com/cgntSOL.png",
+      "type": "multi-validator",
+      "issuer": "Cogent",
+      "tvlSol": 43030.09,
+      "holders": null,
+      "feePct": 0.04,
+      "exchangeRate": 1.271551,
+      "advertisedApy": null,
+      "realizedApy": 6.274,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.071,
+        "mevApy": 0.011,
+        "otherApy": 4.192,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 373,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 919.15
+        },
+        "totalDeployed": 919.15,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.837,
+        "netApyAfterExit": 4.437
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://cogentcrypto.io"
+    },
+    {
+      "symbol": "laineSOL",
+      "mint": "LAinEtNLgpmCP9Rvsf5Hn8W6EhNiKLZQti1xfWMLy6X",
+      "name": "Laine Stake Token",
+      "logoUri": "https://vvmbtadq63n53sdsqhlzbnzhvj5tdfp7moqixyv7rgkk6frqhqqq.arweave.net/rVgZgHD2293IcoHXkLcnqnsxlf9joIviv4mUrxYwPCE",
+      "type": "multi-validator",
+      "issuer": "Laine Token",
+      "tvlSol": 54936.54,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.310727,
+      "advertisedApy": null,
+      "realizedApy": 6.675,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.028,
+        "mevApy": 0.068,
+        "otherApy": 4.579,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 434,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 6.675
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "vSOL",
+      "mint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+      "name": "The Vault",
+      "logoUri": "https://bafkreig55mf3lazzbgndiqyqvdmchdsykvvebww7cqlws6ywgog5xfdzta.ipfs.nftstorage.link/",
+      "type": "multi-validator",
+      "issuer": "The Vault",
+      "tvlSol": 1289067.36,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.149109,
+      "advertisedApy": null,
+      "realizedApy": 4.826,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0,
+      "yieldSplit": {
+        "baseStakingApy": 2.084,
+        "mevApy": 0.054,
+        "otherApy": 2.688,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 127,
+        "stakeConcentration": 0.018,
+        "avgValidatorRank": 229,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 123298.37
+        },
+        "totalDeployed": 123298.37,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.826
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://thevault.finance"
+    },
+    {
+      "symbol": "dzSOL",
+      "mint": "Gekfj7SL2fVpTDxJZmeC46cTYxinjB6gkAnb6EGT6mnn",
+      "name": "DoubleZero Staked SOL",
+      "logoUri": "https://fn474du36qdxqh6szvejo72imufs4tcnskea73kg4jx53e5rarba.arweave.net/K3n-Dpv0B3gf0s1Il39IZQsuTE2SiA_tRuJv3ZOxBEI",
+      "type": "multi-validator",
+      "issuer": "DoubleZero",
+      "tvlSol": 10241151.67,
+      "holders": null,
+      "feePct": 6,
+      "exchangeRate": 1.047532,
+      "advertisedApy": null,
+      "realizedApy": 4.294,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.17,
+      "yieldSplit": {
+        "baseStakingApy": 4.294,
+        "mevApy": 0,
+        "otherApy": 0,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 642,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.439,
+        "netApyAfterExit": 2.855
+      },
+      "auditCount": null,
+      "launchDate": "2025-06-17",
+      "website": "https://doublezero.xyz/"
+    },
+    {
+      "symbol": "bSOL",
+      "mint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+      "name": "BlazeStake Staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1/logo.png",
+      "type": "multi-validator",
+      "issuer": "BlazeStake",
+      "tvlSol": 1040139,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.290721,
+      "advertisedApy": null,
+      "realizedApy": 4.762,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.49,
+      "yieldSplit": {
+        "baseStakingApy": 2.06,
+        "mevApy": 0.04,
+        "otherApy": 2.662,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 747,
+        "stakeConcentration": 0.094,
+        "avgValidatorRank": 338,
+        "delinquentValidatorCount": 39,
+        "grade": "A",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 148724.72,
+          "Save": 214632.68
+        },
+        "totalDeployed": 363357.4,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.762
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "JitoSOL",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "name": "Jito Staked SOL",
+      "logoUri": "https://storage.googleapis.com/token-metadata/JitoSOL-256.png",
+      "type": "multi-validator",
+      "issuer": "Jito",
+      "tvlSol": 10416036.2,
+      "holders": null,
+      "feePct": 4,
+      "exchangeRate": 1.275866,
+      "advertisedApy": null,
+      "realizedApy": 4.85,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0,
+      "yieldSplit": {
+        "baseStakingApy": 2.078,
+        "mevApy": 0.087,
+        "otherApy": 2.685,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 629,
+        "stakeConcentration": 0.067,
+        "avgValidatorRank": 320,
+        "delinquentValidatorCount": 5,
+        "grade": "A",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 1122732.43,
+          "Save": 80048.31
+        },
+        "totalDeployed": 1202780.74,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.85
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://jito.network"
+    },
+    {
+      "symbol": "JSOL",
+      "mint": "7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn",
+      "name": "JPOOL Solana Token",
+      "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn/logo.svg",
+      "type": "multi-validator",
+      "issuer": "JPOOL Solana Token",
+      "tvlSol": 1265897.03,
+      "holders": null,
+      "feePct": 7,
+      "exchangeRate": 1.349217,
+      "advertisedApy": null,
+      "realizedApy": 4.921,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.08,
+      "yieldSplit": {
+        "baseStakingApy": 2.081,
+        "mevApy": 0.056,
+        "otherApy": 2.784,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 219,
+        "stakeConcentration": 0.02,
+        "avgValidatorRank": 193,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 34521.26,
+          "Save": 24799.7
+        },
+        "totalDeployed": 59320.96,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.838,
+        "netApyAfterExit": 4.083
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "LST",
+      "mint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+      "name": "Liquid Staking Token",
+      "logoUri": "https://storage.googleapis.com/static-marginfi/lst.png",
+      "type": "multi-validator",
+      "issuer": null,
+      "tvlSol": 107060.63,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.511993,
+      "advertisedApy": null,
+      "realizedApy": 6.174,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.008,
+        "otherApy": 4.031,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 2026,
+        "stakeConcentration": 0.991,
+        "avgValidatorRank": 306,
+        "delinquentValidatorCount": 2,
+        "grade": "D",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 6.174
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": "https://marginfi.com"
+    },
+    {
+      "symbol": "edgeSOL",
+      "mint": "edge86g9cVz87xcpKpy3J77vbp4wYd9idEV562CCntt",
+      "name": "Edgevana Staked SOL",
+      "logoUri": "https://srv.edgevana.com/img/edgesol.png",
+      "type": "multi-validator",
+      "issuer": "Edgevana",
+      "tvlSol": 834873.19,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.276092,
+      "advertisedApy": null,
+      "realizedApy": 8.822,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": null,
+        "otherApy": 6.687,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 660,
+        "delinquentValidatorCount": 1,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": null,
+      "auditCount": null,
+      "launchDate": "2024-05-29",
+      "website": "https://www.edgevana.com"
+    },
+    {
+      "symbol": "elSOL",
+      "mint": "ELSoL1owwMWQ9foMsutweCsMKbTPVBD9pFqxQGidTaMC",
+      "name": "Enhanced Linkage SOL",
+      "logoUri": "https://arweave.net/4q1KEew_Kqymx6rea_b-VeDX337130aPv0omKRAGPHU",
+      "type": "multi-validator",
+      "issuer": "Enhanced Linkage",
+      "tvlSol": 10580.51,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.272204,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 2,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 46,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.838,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-01",
+      "website": null
+    },
+    {
+      "symbol": "aeroSOL",
+      "mint": "aeroXvCT6tjGVNyTvZy86tFDwE4sYsKCh7FbNDcrcxF",
+      "name": "aeroSOL",
+      "logoUri": "https://raw.githubusercontent.com/phaselabscrypto/.github/main/profile/public/aeroSOL.png",
+      "type": "multi-validator",
+      "issuer": "aeroSOL",
+      "tvlSol": 1076668.13,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.130343,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 90,
+        "stakeConcentration": 0.012,
+        "avgValidatorRank": 253,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.961,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-09",
+      "website": null
+    },
+    {
+      "symbol": "BNSOL",
+      "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+      "name": "Binance Staked SOL",
+      "logoUri": "https://arweave.net/LepI-hea-JrbLMb4L_HpMzaq9k0aHY2-lVSGiBtwvFM?ext=png",
+      "type": "multi-validator",
+      "issuer": "Binance",
+      "tvlSol": 10563531.56,
+      "holders": null,
+      "feePct": 10,
+      "exchangeRate": 1.110411,
+      "advertisedApy": null,
+      "realizedApy": 4.659,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": 0.02,
+      "yieldSplit": {
+        "baseStakingApy": 2.135,
+        "mevApy": 0.086,
+        "otherApy": 2.438,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 5,
+        "stakeConcentration": 0.59,
+        "avgValidatorRank": 322,
+        "delinquentValidatorCount": 0,
+        "grade": "D",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 10915.87,
+          "Save": 168.39
+        },
+        "totalDeployed": 11084.26,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.659
+      },
+      "auditCount": null,
+      "launchDate": "2024-08-26",
+      "website": null
+    },
+    {
+      "symbol": "xandSOL",
+      "mint": "XAnDeUmMcqFyCdef9jzpNgtZPjTj3xUMj9eXKn2reFN",
+      "name": "Xandeum SOL",
+      "logoUri": "https://raw.githubusercontent.com/bernieblume/XAND-meta-2024/main/xandSOL.png",
+      "type": "multi-validator",
+      "issuer": "Xandeum",
+      "tvlSol": 28076.6,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.111826,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 2,
+        "stakeConcentration": 0.591,
+        "avgValidatorRank": 162,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-10-17",
+      "website": null
+    },
+    {
+      "symbol": "raiSOL",
+      "mint": "Ra1so1sTkvX3PorAM9ewqrsUMz9sPSbfFZ5oZUjN4oc",
+      "name": "Rakurai Staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/rakurai-io/token-metadata/master/assets/RaiSOL-Logo.png",
+      "type": "multi-validator",
+      "issuer": "Rakurai",
+      "tvlSol": 27636,
+      "holders": null,
+      "feePct": 0,
+      "exchangeRate": 1.303788,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 170,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-26",
+      "website": null
+    },
+    {
+      "symbol": "jagSOL",
+      "mint": "jag58eRBC1c88LaAsRPspTMvoKJPbnzw9p9fREzHqyV",
+      "name": "JagPool Staked SOL",
+      "logoUri": "https://arweave.net/hsBrk--wCnuMc5fCu6ckQCotTPQy6JJqqzwXa2Euefw",
+      "type": "multi-validator",
+      "issuer": "JagPool",
+      "tvlSol": 760164.62,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.092491,
+      "advertisedApy": null,
+      "realizedApy": 4.526,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.14,
+      "yieldSplit": {
+        "baseStakingApy": 2.035,
+        "mevApy": 0.029,
+        "otherApy": 2.462,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 72,
+        "stakeConcentration": 0.034,
+        "avgValidatorRank": 232,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 4.526
+      },
+      "auditCount": null,
+      "launchDate": "2024-11-24",
+      "website": "https://www.jagpool.xyz/"
+    },
+    {
+      "symbol": "xSHIN",
+      "mint": "xSoL18r4U1k2ALa4yF857VDZJqCKecLtty92nscre3o",
+      "name": "Shinobi Performance Pool Token",
+      "logoUri": "https://xshin.fi/icons/xSHIN_3d.png",
+      "type": "multi-validator",
+      "issuer": "Shinobi Performance Pool Token",
+      "tvlSol": 1104806.64,
+      "holders": null,
+      "feePct": 7,
+      "exchangeRate": 1.156113,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 40,
+        "stakeConcentration": 0.025,
+        "avgValidatorRank": 171,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.376,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-28",
+      "website": null
+    },
+    {
+      "symbol": "LP-SOLAYER",
+      "mint": "sSo1wxKKr6zW2hqf5hZrp2CawLibcwi1pMBqk5bg2G4",
+      "name": "Solayer Stake Pool LP Token",
+      "logoUri": "",
+      "type": "multi-validator",
+      "issuer": "Solayer Pool LP Token",
+      "tvlSol": 147698.86,
+      "holders": null,
+      "feePct": 7,
+      "exchangeRate": 1.148149,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 3,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 515,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 1.43,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2024-05-31",
+      "website": null
+    },
+    {
+      "symbol": "TruSOL",
+      "mint": "6umRHtiuBd1PC6HQhfH9ioNsqY4ihZncZXNPiGu3d3rN",
+      "name": "TruSOL Token",
+      "logoUri": "https://trufin-public-assets.s3.eu-west-2.amazonaws.com/truSOL-logo.svg",
+      "type": "multi-validator",
+      "issuer": "TruSOL Token",
+      "tvlSol": 29675.92,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.574532,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 4,
+        "stakeConcentration": 0.316,
+        "avgValidatorRank": 486,
+        "delinquentValidatorCount": 0,
+        "grade": "C",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": null,
+      "auditCount": null,
+      "launchDate": "2025-03-06",
+      "website": null
+    },
+    {
+      "symbol": "dynoSOL",
+      "mint": "DYNoyS3x5qgbccZg7RPXagm4xQzfnm5iwd9o8pMyJtdE",
+      "name": "dynoSOL",
+      "logoUri": "https://ycfcqd4kivi3yuj7dy6djscn2a7mql24ntvvufef7ltbqri5fila.arweave.net/wIooD4pFUbxRPx48NMhN0D7IL1xs61oUhfrmGEUdKhY",
+      "type": "multi-validator",
+      "issuer": "dynoSOL",
+      "tvlSol": 1632700.49,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.054243,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 68,
+        "stakeConcentration": 0.054,
+        "avgValidatorRank": 232,
+        "delinquentValidatorCount": 0,
+        "grade": "B",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-04-21",
+      "website": null
+    },
+    {
+      "symbol": "sharkSOL",
+      "mint": "BdMLRC2gKyFu8FRBErazzpEaKmB1jcVB9Eq1rXXFm4EV",
+      "name": "SharkPool",
+      "logoUri": "https://raw.githubusercontent.com/sharkslabs/validator/refs/heads/main/sharkpool.jpg",
+      "type": "multi-validator",
+      "issuer": "SharkPool",
+      "tvlSol": 209430.01,
+      "holders": null,
+      "feePct": 5,
+      "exchangeRate": 1.047125,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": null,
+      "auditCount": null,
+      "launchDate": "2025-06-07",
+      "website": null
+    },
+    {
+      "symbol": "sentSOL",
+      "mint": "sntn1oVhhKuytG42jyjneMYnGAtzkpJsBxHNEskTfGp",
+      "name": "sentinelSOL",
+      "logoUri": "https://i.ibb.co/jPS5dYhJ/sentinel-SOL.png",
+      "type": "multi-validator",
+      "issuer": "sentinelSOL",
+      "tvlSol": 2574.96,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.113919,
+      "advertisedApy": null,
+      "realizedApy": null,
+      "realizedApyBasis": null,
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": null,
+        "mevApy": null,
+        "otherApy": null,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": 1,
+        "stakeConcentration": 1,
+        "avgValidatorRank": 94,
+        "delinquentValidatorCount": 0,
+        "grade": "F",
+        "isEstimate": true,
+        "source": "rpc"
+      },
+      "deployment": null,
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.224,
+        "netApyAfterExit": null
+      },
+      "auditCount": null,
+      "launchDate": "2025-08-14",
+      "website": null
+    },
+    {
+      "symbol": "INF",
+      "mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+      "name": "Infinity",
+      "logoUri": "https://bafkreiflz2xxkfn33qjch2wj55bvbn33q3s4mmb6bye5pt3mpgy4t2wg4e.ipfs.nftstorage.link/",
+      "type": "lst-of-lsts",
+      "issuer": "Sanctum",
+      "tvlSol": 2312392.79,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.407837,
+      "advertisedApy": null,
+      "realizedApy": 6.405,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 4.5,
+        "mevApy": null,
+        "otherApy": 1.905,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": null,
+        "stakeConcentration": null,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": null,
+        "grade": null,
+        "isEstimate": true,
+        "source": null
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 18863.51,
+          "Save": 910.82
+        },
+        "totalDeployed": 19774.33,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0,
+        "netApyAfterExit": 6.405
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-07",
+      "website": "https://sanctum.so"
+    },
+    {
+      "symbol": "stSOL",
+      "mint": "7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj",
+      "name": "Lido Staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj/logo.png",
+      "type": "multi-validator",
+      "issuer": "Lido",
+      "tvlSol": 50085.66,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.219142,
+      "advertisedApy": null,
+      "realizedApy": 3.754,
+      "realizedApyBasis": "lifetime",
+      "apyGap": null,
+      "yieldTrend30d": null,
+      "yieldSplit": {
+        "baseStakingApy": 3.754,
+        "mevApy": null,
+        "otherApy": 0,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": null,
+        "stakeConcentration": null,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": null,
+        "grade": null,
+        "isEstimate": true,
+        "source": null
+      },
+      "deployment": {
+        "byProtocol": {
+          "Save": 3519.28
+        },
+        "totalDeployed": 3519.28,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 2.913,
+        "netApyAfterExit": 0.841
+      },
+      "auditCount": null,
+      "launchDate": "2024-06-07",
+      "website": null
+    },
+    {
+      "symbol": "mSOL",
+      "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+      "name": "Marinade staked SOL",
+      "logoUri": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So/logo.png",
+      "type": "multi-validator",
+      "issuer": "Marinade",
+      "tvlSol": 3203038.4,
+      "holders": null,
+      "feePct": null,
+      "exchangeRate": 1.376648,
+      "advertisedApy": null,
+      "realizedApy": 4.712,
+      "realizedApyBasis": "recent",
+      "apyGap": null,
+      "yieldTrend30d": -0.72,
+      "yieldSplit": {
+        "baseStakingApy": 4.5,
+        "mevApy": null,
+        "otherApy": 0.212,
+        "blockspaceApy": null,
+        "isEstimate": true
+      },
+      "decentralization": {
+        "validatorCount": null,
+        "stakeConcentration": null,
+        "avgValidatorRank": null,
+        "delinquentValidatorCount": null,
+        "grade": null,
+        "isEstimate": true,
+        "source": null
+      },
+      "deployment": {
+        "byProtocol": {
+          "Kamino": 235015.28,
+          "Save": 247490.97
+        },
+        "totalDeployed": 482506.25,
+        "note": "Source: DeFiLlama. LSTs can be double-counted (once as SOL, once as the LST in a lending market); treat as an upper bound."
+      },
+      "exitCost": {
+        "sampleSizeSol": 1000,
+        "priceImpactPct": 0.036,
+        "netApyAfterExit": 4.676
+      },
+      "auditCount": null,
+      "launchDate": "2022-07-13",
+      "website": null
+    },
     {
       "symbol": "rkuSOL",
       "mint": "rkubjTrZYioRSeXwDnhwGQzvW3qkcin72JSxUt3WMVp",
@@ -9,19 +3296,19 @@
       "logoUri": "https://arweave.net/0y-faXJ7pArc83FnXv8bNf_0wjloZcTrUBNnbEMJ9Cg",
       "type": "blockspace-yield",
       "issuer": "Raiku",
-      "tvlSol": 178350.03,
+      "tvlSol": 178350.04,
       "holders": null,
       "feePct": null,
       "exchangeRate": 1.029613,
       "advertisedApy": null,
-      "realizedApy": 4.967,
+      "realizedApy": 4.937,
       "realizedApyBasis": "measured",
       "apyGap": null,
       "yieldTrend30d": null,
       "yieldSplit": {
         "baseStakingApy": 4.5,
         "mevApy": null,
-        "otherApy": 0.467,
+        "otherApy": 0.437,
         "blockspaceApy": null,
         "isEstimate": true
       },
@@ -43,8 +3330,8 @@
       },
       "exitCost": {
         "sampleSizeSol": 1000,
-        "priceImpactPct": 0,
-        "netApyAfterExit": 4.967
+        "priceImpactPct": 0.123,
+        "netApyAfterExit": 4.814
       },
       "auditCount": null,
       "launchDate": "2026-05-12",
@@ -52,12 +3339,12 @@
     }
   ],
   "nativeStaking": {
-    "grossApy": 2.128,
-    "medianCommissionPct": 5,
-    "netBaseApy": 2.022,
-    "medianMevApy": null,
-    "totalApy": 2.022,
-    "validatorSample": 250,
-    "note": "Gross 2.13% measured on-chain; median commission 5.0% over 250 high-stake validators; MEV median over 0 measured validators (none — MEV excluded)."
+    "grossApy": 2.135,
+    "medianCommissionPct": 4,
+    "netBaseApy": 2.05,
+    "medianMevApy": 0.045,
+    "totalApy": 2.095,
+    "validatorSample": 198,
+    "note": "Gross 2.13% measured on-chain; median commission 4.0% over 198 high-stake validators; MEV median over 533 measured validators."
   }
 }
