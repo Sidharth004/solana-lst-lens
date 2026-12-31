@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:43:29.209Z",
+  "updatedAt": "2026-12-31T04:12:46.734Z",
   "epoch": null,
   "lstCount": 76,
   "status": "ok",
@@ -22,7 +22,7 @@
     },
     "defillamaYields": {
       "ok": true,
-      "note": "37 APY bootstraps"
+      "note": "38 APY bootstraps"
     },
     "rpc": {
       "ok": true,
@@ -38,7 +38,7 @@
     },
     "inflation": {
       "ok": true,
-      "note": "745 validators, gross 2.14% from 343 gauges, epoch 1127"
+      "note": "363 validators, gross 2.15% from 210 gauges, epoch 1127"
     },
     "jupiterMeta": {
       "ok": true,
